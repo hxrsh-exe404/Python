@@ -2,14 +2,14 @@
 
 # 🐍 Python — From Zero to OOP
 
-### *Mera Python seekhne ka poora safar, chapter by chapter.*
+### *My complete Python learning journey, chapter by chapter.*
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Learning%20in%20Progress-brightgreen?style=for-the-badge)
 ![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)
 ![GitHub Repo stars](https://img.shields.io/github/stars/hxrsh-exe404/Python?style=for-the-badge&color=yellow)
 
-**Basics se lekar OOP tak — simple code, clear examples, zero bakchodi.** 🚀
+**From the basics to OOP: clean code, clear examples, zero fluff.** 🚀
 
 </div>
 
@@ -17,16 +17,16 @@
 
 ## 👋 About This Repo
 
-Yeh repository meri **Python learning journey** ka record hai. Har chapter me concepts ke saath practice code hai, taaki jo bhi Python seekhna chahta hai wo yahan se start kar sake.
+This repository documents my **Python learning journey**. Every chapter pairs core concepts with hands-on practice code, so anyone starting out with Python can learn by reading and running real examples.
 
-Agar tu beginner hai, to chapters ko **order me** follow kar. Har ek chapter pichle wale pe build hota hai. 🧱
+If you're a beginner, follow the chapters **in order**. Each one builds on the previous. 🧱
 
 ---
 
 ## 📚 Table of Contents
 
-| # | Chapter | Kya seekhega |
-|---|---------|--------------|
+| # | Chapter | What You'll Learn |
+|---|---------|-------------------|
 | 01 | [Variables & Data Types](#-01-variables--data-types) | Variables, int, float, str, bool, type casting |
 | 02 | [Strings & Conditional Statements](#-02-strings--conditional-statements) | String methods, slicing, if / elif / else |
 | 03 | [List & Tuple](#-03-list--tuple) | Ordered collections, indexing, methods |
@@ -34,18 +34,18 @@ Agar tu beginner hai, to chapters ko **order me** follow kar. Har ek chapter pic
 | 05 | [Loops](#-05-loops) | for, while, break, continue, nested loops |
 | 06 | [Functions & Recursion](#-06-functions--recursion) | def, arguments, return, lambda, recursion |
 | 07 | [Input & Output](#-07-input--output) | input(), print(), formatting, file handling |
-| 08 | [OOP in Python](#-08-oops-in-python--classes--objects) | Classes, objects, constructors, inheritance |
+| 08 | [OOP in Python](#-08-oop-in-python--classes--objects) | Classes, objects, constructors, inheritance |
 
 ---
 
 ## 🧠 01. Variables & Data Types
 
-Python ki foundation. Yahan se sab shuru hota hai.
+The foundation of Python. Everything starts here.
 
-- Variables kya hote hain aur naming rules
+- What variables are and the naming rules
 - Data types: `int`, `float`, `str`, `bool`, `complex`
-- `type()` aur type casting
-- Multiple assignment aur swapping
+- `type()` and type casting
+- Multiple assignment and swapping values
 
 ```python
 name = "Harsh"
@@ -59,12 +59,12 @@ print(type(name), type(age), type(is_coder))
 
 ## ✂️ 02. Strings & Conditional Statements
 
-Text ke saath khelna aur code ko decision lena sikhana.
+Working with text and teaching your code to make decisions.
 
-- String indexing, slicing, aur important methods (`upper`, `lower`, `strip`, `replace`, `split`, `join`)
+- String indexing, slicing, and essential methods (`upper`, `lower`, `strip`, `replace`, `split`, `join`)
 - f-strings
 - `if`, `elif`, `else`
-- Comparison aur logical operators (`and`, `or`, `not`)
+- Comparison and logical operators (`and`, `or`, `not`)
 
 ```python
 marks = 82
@@ -74,19 +74,19 @@ if marks >= 90:
 elif marks >= 75:
     print("Great job 🔥")
 else:
-    print("Aur mehnat karni hai 💪")
+    print("Keep pushing 💪")
 ```
 
 ---
 
 ## 📦 03. List & Tuple
 
-Ek saath bahut saara data store karna.
+Storing multiple values in a single variable.
 
-- List creation, indexing, slicing
+- Creating lists, indexing, and slicing
 - `append`, `insert`, `remove`, `pop`, `sort`, `reverse`
-- Tuple aur uski immutability
-- List vs Tuple: kab kya use karna hai
+- Tuples and immutability
+- List vs Tuple: when to use which
 
 ```python
 fruits = ["apple", "mango", "banana"]
@@ -99,7 +99,7 @@ coords = (10, 20)
 
 ## 🗂️ 04. Dictionary & Set
 
-Fast lookup aur unique data ka kamaal.
+Fast lookups and unique data.
 
 - Dictionary: key-value pairs, `get`, `keys`, `values`, `items`, `update`
 - Set: unique elements, `add`, `remove`
@@ -114,12 +114,12 @@ unique_nums = {1, 2, 2, 3, 3}   # {1, 2, 3}
 
 ## 🔁 05. Loops
 
-Ek kaam baar baar karwane ka smart tareeka.
+Repeat tasks the smart way.
 
-- `for` loop aur `range()`
+- `for` loop and `range()`
 - `while` loop
 - `break`, `continue`, `pass`
-- Nested loops aur pattern printing
+- Nested loops and pattern printing
 
 ```python
 for i in range(1, 6):
@@ -130,13 +130,13 @@ for i in range(1, 6):
 
 ## 🧩 06. Functions & Recursion
 
-Code ko reusable aur clean banao.
+Write code that's reusable and clean.
 
-- Function define aur call karna
+- Defining and calling functions
 - Arguments: positional, keyword, default, `*args`, `**kwargs`
-- `return` statement
+- The `return` statement
 - Lambda functions
-- Recursion (factorial, fibonacci)
+- Recursion (factorial, Fibonacci)
 
 ```python
 def factorial(n):
@@ -151,29 +151,29 @@ print(factorial(5))   # 120
 
 ## ⌨️ 07. Input & Output
 
-User se baat karna sikho.
+Make your programs interactive.
 
-- `input()` se data lena
-- `print()` ke parameters (`sep`, `end`)
+- Taking user input with `input()`
+- `print()` parameters (`sep`, `end`)
 - String formatting
 - Basic file handling (read / write)
 
 ```python
-name = input("Tera naam? ")
+name = input("What's your name? ")
 print(f"Welcome, {name}! 😎")
 ```
 
 ---
 
-## 🏗️ 08. OOPs in Python — Classes & Objects
+## 🏗️ 08. OOP in Python — Classes & Objects
 
-Real programmer wali cheez yahan se shuru hoti hai.
+Where real-world programming begins.
 
-- Class aur Object
-- `__init__` constructor aur `self`
-- Instance vs Class variables
+- Classes and objects
+- The `__init__` constructor and `self`
+- Instance vs class variables
 - Methods
-- Inheritance, Encapsulation, Polymorphism, Abstraction
+- Inheritance, encapsulation, polymorphism, abstraction
 
 ```python
 class Car:
@@ -190,20 +190,20 @@ my_car.drive()
 
 ---
 
-## 🚀 How to Run
+## 🚀 Getting Started
 
 ```bash
-# 1. Repo clone kar
+# 1. Clone the repository
 git clone https://github.com/hxrsh-exe404/Python.git
 
-# 2. Folder me ja
+# 2. Move into the folder
 cd Python
 
-# 3. Koi bhi file run kar
+# 3. Run any file
 python filename.py
 ```
 
-> 💡 **Requirement:** Python 3.x installed hona chahiye. Check karne ke liye: `python --version`
+> 💡 **Requirement:** Python 3.x must be installed. Check with `python --version`.
 
 ---
 
@@ -224,19 +224,20 @@ python filename.py
 
 ---
 
-## 🤝 Contribute
+## 🤝 Contributing
 
-Koi galti mile ya improvement ka idea ho? 
-1. Repo ko **fork** kar 🍴
-2. Naya branch bana: `git checkout -b feature/cool-idea`
-3. Changes commit kar: `git commit -m "Added cool stuff"`
-4. Push kar aur **Pull Request** khol 🎉
+Found a bug or have an idea to improve something?
+
+1. **Fork** the repo 🍴
+2. Create a new branch: `git checkout -b feature/cool-idea`
+3. Commit your changes: `git commit -m "Add cool stuff"`
+4. Push and open a **Pull Request** 🎉
 
 ---
 
 ## ⭐ Support
 
-Agar yeh repo tere kaam aaya, to ek **star** zaroor de. Isse motivation milta hai aur aur bhi chapters aate rahenge! 🙌
+If this repo helped you, drop a **star**. It keeps me motivated to add more chapters! 🙌
 
 ---
 
@@ -244,6 +245,6 @@ Agar yeh repo tere kaam aaya, to ek **star** zaroor de. Isse motivation milta ha
 
 ### Made with 💻 and ☕ by [Harsh](https://github.com/hxrsh-exe404)
 
-*"Code likho, galti karo, seekho, repeat."* 🔁
+*"Write code, make mistakes, learn, repeat."* 🔁
 
 </div>
