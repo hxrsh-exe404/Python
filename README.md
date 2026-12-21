@@ -1,250 +1,99 @@
-<div align="center">
+# 🐍 Python: From Basics to OOP
 
-# 🐍 Python — From Zero to OOP
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white)
 
-### *My complete Python learning journey, chapter by chapter.*
+My Python learning journey, from the first `print()` to object-oriented programming. Each topic has small, commented example programs and practice problems.
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Learning%20in%20Progress-brightgreen?style=for-the-badge)
-![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)
-![GitHub Repo stars](https://img.shields.io/github/stars/hxrsh-exe404/Python?style=for-the-badge&color=yellow)
+## 📚 Topics
 
-**From the basics to OOP: clean code, clear examples, zero fluff.** 🚀
+Follow them in order if you are a beginner.
 
-</div>
+### 1. Basics
 
----
+Variables, type conversion, operators, input/output
 
-## 👋 About This Repo
+- **Concepts:** [main](main.py) · [Firstprogram](Firstprogram.py) · [variable](variable.py) · [typeconversion](typeconversion.py) · [operators](operators.py) · [input](input.py) · [sum2no](sum2no.py)
+- **Practice:** [1](practice1.py) · [2](practice2.py) · [3](practice3.py) · [4](practice4.py)
 
-This repository documents my **Python learning journey**. Every chapter pairs core concepts with hands-on practice code, so anyone starting out with Python can learn by reading and running real examples.
+### 2. Strings
 
-If you're a beginner, follow the chapters **in order**. Each one builds on the previous. 🧱
+Indexing, slicing, concatenation, string methods
 
----
+- **Concepts:** [string](string.py) · [stringConcatenation](stringConcatenation.py) · [stringIndexing](stringIndexing.py) · [stringSlicing](stringSlicing.py) · [stringFun](stringFun.py)
+- **Practice:** [5](practice5.py) · [6](practice6.py)
 
-## 📚 Table of Contents
+### 3. Conditionals
 
-| # | Chapter | What You'll Learn |
-|---|---------|-------------------|
-| 01 | [Variables & Data Types](#-01-variables--data-types) | Variables, int, float, str, bool, type casting |
-| 02 | [Strings & Conditional Statements](#-02-strings--conditional-statements) | String methods, slicing, if / elif / else |
-| 03 | [List & Tuple](#-03-list--tuple) | Ordered collections, indexing, methods |
-| 04 | [Dictionary & Set](#-04-dictionary--set) | Key-value pairs, unique items, set operations |
-| 05 | [Loops](#-05-loops) | for, while, break, continue, nested loops |
-| 06 | [Functions & Recursion](#-06-functions--recursion) | def, arguments, return, lambda, recursion |
-| 07 | [Input & Output](#-07-input--output) | input(), print(), formatting, file handling |
-| 08 | [OOP in Python](#-08-oop-in-python--classes--objects) | Classes, objects, constructors, inheritance |
+`if` / `elif` / `else`, nested conditions
 
----
+- **Concepts:** [conditionalStatement](conditionalStatement.py) · [conditionNesting](conditionNesting.py)
+- **Practice:** [7](practice7.py) · [8](practice8.py) · [9](practice9.py) · [10](practice10.py)
 
-## 🧠 01. Variables & Data Types
+### 4. Lists & Tuples
 
-The foundation of Python. Everything starts here.
+Indexing, slicing, list and tuple methods
 
-- What variables are and the naming rules
-- Data types: `int`, `float`, `str`, `bool`, `complex`
-- `type()` and type casting
-- Multiple assignment and swapping values
+- **Concepts:** [list](list.py) · [listSlicing](listSlicing.py) · [listMethod](listMethod.py) · [tuple](tuple.py)
+- **Practice:** [11](practice11.py) · [12](practice12.py) · [13](practice13.py)
 
-```python
-name = "Harsh"
-age = 20
-is_coder = True
+### 5. Dictionaries & Sets
 
-print(type(name), type(age), type(is_coder))
-```
+Key-value pairs, nesting, set operations
 
----
+- **Concepts:** [dictionary](dictionary.py) · [nestedDictionary](nestedDictionary.py) · [dictionaryMethod](dictionaryMethod.py) · [sets](sets.py) · [setMethod](setMethod.py)
+- **Practice:** [15](practice15.py) · [16](practice16.py) · [17](practice17.py) · [18](practice18.py)
 
-## ✂️ 02. Strings & Conditional Statements
+### 6. Loops
 
-Working with text and teaching your code to make decisions.
+`while`, `for`, `range()`, `break`, `continue`, `pass`
 
-- String indexing, slicing, and essential methods (`upper`, `lower`, `strip`, `replace`, `split`, `join`)
-- f-strings
-- `if`, `elif`, `else`
-- Comparison and logical operators (`and`, `or`, `not`)
+- **Concepts:** [whileLoop](whileLoop.py) · [forLoop](forLoop.py) · [range](range.py) · [break](break.py) · [continue](continue.py) · [passStatement](passStatement.py)
+- **Practice:** [19](practice19.py) · [20](practice20.py) · [21](practice21.py) · [22](practice22.py) · [23](practice23.py) · [24](practice24.py) · [25](practice25.py) · [26](practice26.py) · [27](practice27.py) · [28](practice28.py) · [29](practice29.py) · [30](practice30.py)
 
-```python
-marks = 82
+### 7. Functions & Recursion
 
-if marks >= 90:
-    print("Topper 🏆")
-elif marks >= 75:
-    print("Great job 🔥")
-else:
-    print("Keep pushing 💪")
-```
+Parameters, default values, return, recursion
 
----
+- **Concepts:** [function](function.py) · [defaultParameter](defaultParameter.py) · [avg3numbers](avg3numbers.py) · [recursion](recursion.py) · [factRecursion](factRecursion.py)
+- **Practice:** [31](practice31.py) · [32](practice32.py) · [33](practice33.py) · [34](practice34.py) · [35](practice35.py) · [36](practice36.py)
 
-## 📦 03. List & Tuple
+### 8. File I/O
 
-Storing multiple values in a single variable.
+File modes, read, write, `with`, deleting files
 
-- Creating lists, indexing, and slicing
-- `append`, `insert`, `remove`, `pop`, `sort`, `reverse`
-- Tuples and immutability
-- List vs Tuple: when to use which
+- **Concepts:** [iO](iO.py) · [ioWrite](ioWrite.py) · [withSyntax](withSyntax.py) · [deletingFile](deletingFile.py)
+- **Practice:** [37](practice37.py) · [38](practice38.py) · [39](practice39.py) · [40](practice40.py) · [41](practice41.py)
 
-```python
-fruits = ["apple", "mango", "banana"]
-fruits.append("orange")
+### 9. OOP basics
 
-coords = (10, 20)
-```
+Classes, objects, attributes, methods, constructors, `del`
 
----
+- **Concepts:** [oops](oops.py) · [oopsConstructor](oopsConstructor.py) · [oopsAttributes](oopsAttributes.py) · [oopsMethods](oopsMethods.py) · [oopsStatic_method](oopsStatic_method.py) · [oopsClass_Method](oopsClass_Method.py) · [oopsPropery_DEcorator](oopsPropery_DEcorator.py) · [oopsDel_keyword](oopsDel_keyword.py)
 
-## 🗂️ 04. Dictionary & Set
+### 10. OOP pillars
 
-Fast lookups and unique data.
+Abstraction, encapsulation, inheritance, `super()`, polymorphism
 
-- Dictionary: key-value pairs, `get`, `keys`, `values`, `items`, `update`
-- Set: unique elements, `add`, `remove`
-- Set operations: union, intersection, difference
-
-```python
-student = {"name": "Harsh", "course": "Python"}
-unique_nums = {1, 2, 2, 3, 3}   # {1, 2, 3}
-```
-
----
-
-## 🔁 05. Loops
-
-Repeat tasks the smart way.
-
-- `for` loop and `range()`
-- `while` loop
-- `break`, `continue`, `pass`
-- Nested loops and pattern printing
-
-```python
-for i in range(1, 6):
-    print("⭐" * i)
-```
-
----
-
-## 🧩 06. Functions & Recursion
-
-Write code that's reusable and clean.
-
-- Defining and calling functions
-- Arguments: positional, keyword, default, `*args`, `**kwargs`
-- The `return` statement
-- Lambda functions
-- Recursion (factorial, Fibonacci)
-
-```python
-def factorial(n):
-    if n == 0:
-        return 1
-    return n * factorial(n - 1)
-
-print(factorial(5))   # 120
-```
-
----
-
-## ⌨️ 07. Input & Output
-
-Make your programs interactive.
-
-- Taking user input with `input()`
-- `print()` parameters (`sep`, `end`)
-- String formatting
-- Basic file handling (read / write)
-
-```python
-name = input("What's your name? ")
-print(f"Welcome, {name}! 😎")
-```
-
----
-
-## 🏗️ 08. OOP in Python — Classes & Objects
-
-Where real-world programming begins.
-
-- Classes and objects
-- The `__init__` constructor and `self`
-- Instance vs class variables
-- Methods
-- Inheritance, encapsulation, polymorphism, abstraction
-
-```python
-class Car:
-    def __init__(self, brand, speed):
-        self.brand = brand
-        self.speed = speed
-
-    def drive(self):
-        print(f"{self.brand} is running at {self.speed} km/h 🏎️")
-
-my_car = Car("BMW", 120)
-my_car.drive()
-```
-
----
+- **Concepts:** [oopsAbstration](oopsAbstration.py) · [oopsEncapsulation](oopsEncapsulation.py) · [oopsPublic_private](oopsPublic_private.py) · [oopsPublic_private1](oopsPublic_private1.py) · [oopsInheritance](oopsInheritance.py) · [oopsMultiLevel_Inheritance](oopsMultiLevel_Inheritance.py) · [oopsMultiple_Inheritance](oopsMultiple_Inheritance.py) · [oopsSuper_method](oopsSuper_method.py) · [oopsPolymorphism](oopsPolymorphism.py)
+- **Practice:** [42](practice42.py) · [43](practice43.py) · [44](practice44.py) · [45](practice45.py) · [46](practice46.py)
 
 ## 🚀 Getting Started
 
 ```bash
-# 1. Clone the repository
 git clone https://github.com/hxrsh-exe404/Python.git
-
-# 2. Move into the folder
-cd Python
-
-# 3. Run any file
-python filename.py
+python Python/variable.py
 ```
 
-> 💡 **Requirement:** Python 3.x must be installed. Check with `python --version`.
+> **Note:** File I/O programs use paths like `Python/demo.txt`, so run them from the folder that **contains** `Python/`, as shown above. Run `ioWrite.py` before `withSyntax.py` or `deletingFile.py`, because it creates `sample.txt`.
 
----
+## 🗺️ Up Next
 
-## 🗺️ Roadmap
+- [ ] Exception handling
+- [ ] Modules and libraries
+- [ ] Mini projects
 
-- [x] Variables & Data Types
-- [x] Strings & Conditional Statements
-- [x] List & Tuple
-- [x] Dictionary & Set
-- [x] Loops
-- [x] Functions & Recursion
-- [x] Input & Output
-- [x] OOP: Classes & Objects
-- [ ] File Handling (deep dive)
-- [ ] Exception Handling
-- [ ] Modules & Libraries
-- [ ] Mini Projects 🔥
+## 👤 Author
 
----
+**Harsh** ([@hxrsh-exe404](https://github.com/hxrsh-exe404))
 
-## 🤝 Contributing
-
-Found a bug or have an idea to improve something?
-
-1. **Fork** the repo 🍴
-2. Create a new branch: `git checkout -b feature/cool-idea`
-3. Commit your changes: `git commit -m "Add cool stuff"`
-4. Push and open a **Pull Request** 🎉
-
----
-
-## ⭐ Support
-
-If this repo helped you, drop a **star**. It keeps me motivated to add more chapters! 🙌
-
----
-
-<div align="center">
-
-### Made with 💻 and ☕ by [Harsh](https://github.com/hxrsh-exe404)
-
-*"Write code, make mistakes, learn, repeat."* 🔁
-
-</div>
+⭐ If this repo helped you, consider giving it a star.
